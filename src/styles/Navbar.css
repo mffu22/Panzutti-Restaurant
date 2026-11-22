@@ -1,0 +1,168 @@
+.site-header {
+  width: 100%;
+  font-family: Georgia, 'Times New Roman', serif !important;
+}
+
+/* Top Bar */
+
+.site-header .top-bar {
+  width: 100%;
+  background-color: #40332b !important;
+  color: #d8cbbd !important;
+  padding: 10px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  box-sizing: border-box;
+}
+
+.site-header .top-bar-message {
+  font-style: italic;
+}
+
+.site-header .top-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.site-header .top-bar-info a {
+  padding: 0 15px;
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+  color: #d8cbbd !important;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.site-header .top-bar-info a:hover {
+  color: #e96b45 !important;
+}
+
+/* Navbar */
+
+.site-header .navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background-color: #514239 !important;
+  box-sizing: border-box;
+}
+
+.site-header .navbar-logo {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header .navbar-logo a {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 38px;
+  font-weight: normal;
+  font-style: italic;
+  color: #f5f0e8 !important;
+  text-decoration: none;
+}
+
+.site-header .navbar-logo span {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #d8cbbd !important;
+  text-align: center;
+  margin-top: -5px;
+}
+
+/* Navigation Links */
+
+.site-header .navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.site-header .navbar-links a {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 15px;
+  color: #e8dfd3 !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-header .navbar-links a:hover {
+  color: #e96b45 !important;
+}
+
+/* Cart Icon */
+
+.site-header .navbar-links .navbar-cart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+
+.site-header .cart-icon {
+  font-size: 20px;
+}
+
+.site-header .cart-count {
+  background-color: #e96b45;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .site-header .top-bar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 5%;
+    text-align: center;
+  }
+
+  .site-header .top-bar-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .site-header .top-bar-info a {
+    padding: 0;
+    border: none;
+  }
+
+  .site-header .navbar {
+    padding: 20px 5%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .site-header .navbar-links {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-header .navbar-logo a {
+    font-size: 32px;
+  }
+
+  .site-header .navbar-links a {
+    font-size: 14px;
+  }
+
+  .site-header .cart-icon {
+    font-size: 18px;
+  }
+}

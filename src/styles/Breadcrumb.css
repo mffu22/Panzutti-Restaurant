@@ -1,0 +1,39 @@
+.breadcrumb {
+  background-color: #e8e2d9;
+  padding: 25px 10%;
+  border-bottom: 4px solid #ddd5ca;
+}
+
+.breadcrumb-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 32px;
+  font-style: italic;
+  color: #e96b45;
+}
+
+.breadcrumb-content a {
+  color: #e96b45;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.breadcrumb-content a:hover {
+  color: #514239;
+}
+
+.breadcrumb-content span {
+  color: #e96b45;
+}
+
+@media (max-width: 768px) {
+  .breadcrumb {
+    padding: 20px 5%;
+  }
+
+  .breadcrumb-content {
+    font-size: 25px;
+  }
+}

@@ -1,0 +1,269 @@
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-page {
+  background-color: #eeeae5;
+  color: #514239;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.contact-layout {
+  width: 75%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 0 65px;
+  display: grid;
+  grid-template-columns: 2fr 0.7fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.contact-main {
+  min-width: 0;
+}
+
+/* =========================
+   MAP
+========================= */
+
+.contact-map {
+  width: 100%;
+  height: 280px;
+  border: 1px solid #ddd5ca;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: #e8e2d9;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form-section {
+  margin-top: 35px;
+}
+
+.contact-form-section h2,
+.contact-sidebar h2 {
+  font-size: 23px;
+  font-weight: normal;
+  font-style: italic;
+  color: #66615d;
+  margin: 0 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ddd5ca;
+}
+
+.contact-form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.contact-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #e5e0d9;
+  border: 1px solid #dcd6ce;
+  padding: 15px 12px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #514239;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #e96b45;
+}
+
+.contact-form textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+.contact-form button {
+  display: block;
+  margin: 15px 0 0 auto;
+  background-color: #e96b45;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #514239;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.contact-sidebar {
+  min-width: 0;
+}
+
+.working-hours {
+  margin-bottom: 30px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #555;
+}
+
+.hours-row span:last-child {
+  color: #e96b45;
+  font-style: italic;
+}
+
+.hours-row .holiday {
+  color: #e96b45;
+  font-style: italic;
+}
+
+.hours-note {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #555;
+  margin-top: 15px;
+}
+
+/* =========================
+   OUR EXPERTISE
+========================= */
+
+.contact-expertise h2 {
+  margin-bottom: 15px;
+}
+
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.expertise-item {
+  margin-bottom: 1px;
+}
+
+.expertise-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #514239;
+  color: #eee5d5;
+  border: none;
+  padding: 14px 12px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.expertise-button span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.expertise-button:hover,
+.expertise-button.active {
+  background-color: #e96b45;
+}
+
+.expertise-content {
+  padding: 15px 10px;
+  background-color: transparent;
+}
+
+.expertise-content p {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .contact-layout {
+    width: 90%;
+    grid-template-columns: 1.7fr 0.8fr;
+    gap: 20px;
+  }
+
+  .contact-form-fields {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-layout {
+    width: 90%;
+    grid-template-columns: 1fr;
+    padding: 35px 0 45px;
+  }
+
+  .contact-map {
+    height: 300px;
+  }
+
+  .contact-form-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form textarea {
+    height: 160px;
+  }
+
+  .contact-sidebar {
+    margin-top: 15px;
+  }
+
+  .hours-row {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-map {
+    height: 240px;
+  }
+
+  .contact-form-section h2,
+  .contact-sidebar h2 {
+    font-size: 21px;
+  }
+}
