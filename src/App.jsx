@@ -1,6 +1,8 @@
+
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 import Home from './pages/Home'
 import Menu from './pages/Menu'
 import About from './pages/About'
@@ -14,9 +16,20 @@ import Shop from './pages/Shop'
 import Reservations from './pages/Reservations'
 import Checkout from './pages/Checkout'
 
+function ScrollToTop() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+
+  return null
+}
+
 function App() {
   return (
     <CartProvider>
+      <ScrollToTop />
       <Navbar />
 
       <Routes>
