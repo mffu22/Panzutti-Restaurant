@@ -1,7 +1,25 @@
+
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import '../styles/Footer.css'
 
 function Footer() {
+  const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
+  const [isSubscribed, setIsSubscribed] = useState(false)
+
+  const handleSubscribe = (e) => {
+    e.preventDefault()
+
+    if (!name.trim() || !email.trim()) {
+      return
+    }
+
+    setIsSubscribed(true)
+    setName('')
+    setEmail('')
+  }
+
   return (
     <footer className="footer">
       <div className="footer-container">
@@ -25,10 +43,31 @@ function Footer() {
           <h3>Newsletter</h3>
           <p>Enter your name and email address to subscribe to our newsletter.</p>
 
-          <input type="text" placeholder="Enter Name" />
-          <input type="email" placeholder="Enter Email" />
+          {isSubscribed ? (
+            <p className="newsletter-success" role="status">
+              Subscribed successfully!
+            </p>
+          ) : (
+            <form className="newsletter-form" onSubmit={handleSubscribe}>
+              <input
+                type="text"
+                placeholder="Enter Name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                required
+              />
 
-          <button>Subscribe</button>
+              <input
+                type="email"
+                placeholder="Enter Email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+              />
+
+              <button type="submit">Subscribe</button>
+            </form>
+          )}
         </div>
 
         {/* Contact */}

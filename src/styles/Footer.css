@@ -216,3 +216,26 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Newsletter Form */
+
+.newsletter-form {
+  width: 100%;
+}
+
+.newsletter-form input {
+  display: block;
+  width: 100%;
+}
+
+/* Newsletter Success Message */
+
+.footer-column .newsletter-success {
+  color: #d6c5a5;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #44372f;
+  border-left: 3px solid #e96b45;
+}

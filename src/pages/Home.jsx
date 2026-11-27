@@ -1,4 +1,6 @@
+
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import '../styles/Home.css'
 
 const heroSlides = [
@@ -176,7 +178,9 @@ function Home() {
           </p>
         </div>
 
-        <button>Explore Menu</button>
+        <Link to="/menu" className="promo-menu-button">
+          Explore Menu
+        </Link>
       </section>
 
     </main>

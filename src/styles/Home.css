@@ -421,3 +421,20 @@
     align-items: flex-start;
   }
 }
+
+.promo-menu-button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: none;
+  background-color: #e96b45;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.promo-menu-button:hover {
+  background-color: #c65353;
+}
